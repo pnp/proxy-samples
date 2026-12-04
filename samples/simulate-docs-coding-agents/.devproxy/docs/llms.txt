@@ -1,0 +1,10 @@
+# Contoso Widgets API
+
+> The Contoso Widgets API is a REST API for managing widgets in your Contoso workspace. Use these pages to learn how to authenticate, list, and create widgets, and how to handle errors. All pages are in Markdown.
+
+## Docs
+
+- [Authentication](https://docs.contoso.com/widgets/authentication.md): How to authenticate requests with an API key
+- [List widgets](https://docs.contoso.com/widgets/list-widgets.md): How to list widgets and page through results
+- [Create a widget](https://docs.contoso.com/widgets/create-widget.md): How to create a new widget
+- [Errors](https://docs.contoso.com/widgets/errors.md): Error format, error codes, and how to handle throttling
