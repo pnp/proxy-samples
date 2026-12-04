@@ -1,0 +1,67 @@
+[
+  {
+    "name": "pnp-devproxy-simulate-docs-coding-agents",
+    "source": "pnp",
+    "title": "Simulate docs for coding agents",
+    "shortDescription": "This sample shows how to use Dev Proxy to simulate documentation that coding agents like GitHub Copilot and Claude Code read when they write code. Use it to see how agents use your docs before you publish them.",
+    "url": "https://github.com/pnp/proxy-samples/tree/main/samples/simulate-docs-coding-agents",
+    "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/proxy-samples/tree/main/samples/simulate-docs-coding-agents",
+    "longDescription": [
+      "This sample shows how to use Dev Proxy to simulate documentation that coding agents like GitHub Copilot and Claude Code read when they write code. Use it to see how agents use your docs before you publish them."
+    ],
+    "creationDateTime": "2026-12-04",
+    "updateDateTime": "2026-12-04",
+    "products": [
+      "Dev Proxy"
+    ],
+    "metadata": [
+      {
+        "key": "SAMPLE ID",
+        "value": "simulate-docs-coding-agents"
+      },
+      {
+        "key": "PRESET",
+        "value": "No"
+      },
+      {
+        "key": "MOCKS",
+        "value": "Yes"
+      },
+      {
+        "key": "PLUGIN",
+        "value": "No"
+      },
+      {
+        "key": "PROXY VERSION",
+        "value": "v4.0.0"
+      }
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://github.com/pnp/proxy-samples/raw/main/samples/simulate-docs-coding-agents/assets/screenshot.png",
+        "alt": "GitHub Copilot CLI answering a question using docs simulated by Dev Proxy"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "waldekmastykarz",
+        "pictureUrl": "https://github.com/waldekmastykarz.png",
+        "name": "Waldek Mastykarz"
+      }
+    ],
+    "references": [
+      {
+        "name": "Mock responses",
+        "description": "Learn how to use Dev Proxy to return mock responses.",
+        "url": "https://learn.microsoft.com/microsoft-cloud/dev/dev-proxy/how-to/mock-responses"
+      },
+      {
+        "name": "Get started with the Dev Proxy",
+        "description": "The tutorial will introduce you to the Dev Proxy and show you how to use its features.",
+        "url": "https://learn.microsoft.com/microsoft-cloud/dev/dev-proxy/get-started"
+      }
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dotnet/dev-proxy/main/schemas/v4.0.0/mockresponseplugin.mocksfile.schema.json",
+  "mocks": [
+    {
+      "request": {
+        "url": "https://docs.contoso.com/widgets/authentication.md",
+        "method": "GET"
+      },
+      "response": {
+        "statusCode": 200,
+        "headers": [
+          {
+            "name": "content-type",
+            "value": "text/markdown; charset=utf-8"
+          }
+        ],
+        "body": "@docs/widgets/authentication.md"
+      }
+    },
+    {
+      "request": {
+        "url": "https://docs.contoso.com/widgets/list-widgets.md",
+        "method": "GET"
+      },
+      "response": {
+        "statusCode": 200,
+        "headers": [
+          {
+            "name": "content-type",
+            "value": "text/markdown; charset=utf-8"
+          }
+        ],
+        "body": "@docs/widgets/list-widgets.md"
+      }
+    },
+    {
+      "request": {
+        "url": "https://docs.contoso.com/widgets/create-widget.md",
+        "method": "GET"
+      },
+      "response": {
+        "statusCode": 200,
+        "headers": [
+          {
+            "name": "content-type",
+            "value": "text/markdown; charset=utf-8"
+          }
+        ],
+        "body": "@docs/widgets/create-widget.md"
+      }
+    },
+    {
+      "request": {
+        "url": "https://docs.contoso.com/widgets/errors.md",
+        "method": "GET"
+      },
+      "response": {
+        "statusCode": 200,
+        "headers": [
+          {
+            "name": "content-type",
+            "value": "text/markdown; charset=utf-8"
+          }
+        ],
+        "body": "@docs/widgets/errors.md"
+      }
+    },
+    {
+      "request": {
+        "url": "https://docs.contoso.com/llms.txt",
+        "method": "GET"
+      },
+      "response": {
+        "statusCode": 200,
+        "headers": [
+          {
+            "name": "content-type",
+            "value": "text/markdown; charset=utf-8"
+          }
+        ],
+        "body": "@docs/llms.txt"
+      }
+    },
+    {
+      "request": {
+        "url": "https://docs.contoso.com/*"
+      },
+      "response": {
+        "statusCode": 404,
+        "headers": [
+          {
+            "name": "content-type",
+            "value": "text/plain; charset=utf-8"
+          }
+        ],
+        "body": "Page not found. See https://docs.contoso.com/llms.txt for the list of available pages."
+      }
+    }
+  ]
+}
