@@ -8,7 +8,7 @@ This sample illustrates how to use Dev Proxy to check if your app is calling API
 
 ## Compatibility
 
-![Dev Proxy v4.0.0](https://aka.ms/devproxy/badge/v4.0.0)
+![Dev Proxy v4.1.0](https://aka.ms/devproxy/badge/v4.1.0)
 
 ## Contributors
 
@@ -18,6 +18,7 @@ This sample illustrates how to use Dev Proxy to check if your app is calling API
 
 Version|Date|Comments
 -------|----|--------
+1.12|December 9, 2026|Updated to Dev Proxy v4.1.0
 1.11|October 29, 2026|Updated to Dev Proxy v4.0.0
 1.10|September 28, 2026|Updated to Dev Proxy v3.3.1
 1.9|July 1, 2026|Updated to Dev Proxy v3.1.0

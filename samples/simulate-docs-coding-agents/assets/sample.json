@@ -10,7 +10,7 @@
       "This sample shows how to use Dev Proxy to simulate documentation that coding agents like GitHub Copilot and Claude Code read when they write code. Use it to see how agents use your docs before you publish them."
     ],
     "creationDateTime": "2026-12-04",
-    "updateDateTime": "2026-12-04",
+    "updateDateTime": "2026-12-09",
     "products": [
       "Dev Proxy"
     ],
@@ -33,7 +33,7 @@
       },
       {
         "key": "PROXY VERSION",
-        "value": "v4.0.0"
+        "value": "v4.1.0"
       }
     ],
     "thumbnails": [

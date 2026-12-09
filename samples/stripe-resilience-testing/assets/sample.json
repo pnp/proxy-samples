@@ -10,7 +10,7 @@
       "Test how your app handles Stripe API errors, rate limiting, and slow responses"
     ],
     "creationDateTime": "2026-01-18",
-    "updateDateTime": "2026-10-29",
+    "updateDateTime": "2026-12-09",
     "products": [
       "Dev Proxy",
       "Stripe"
@@ -34,7 +34,7 @@
       },
       {
         "key": "PROXY VERSION",
-        "value": "v4.0.0"
+        "value": "v4.1.0"
       }
     ],
     "thumbnails": [

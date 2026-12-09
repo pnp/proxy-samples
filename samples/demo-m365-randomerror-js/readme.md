@@ -8,7 +8,7 @@ This sample contains a demo web application connected to Microsoft Graph. Using 
 
 ## Compatibility
 
-![Dev Proxy v4.0.0](https://aka.ms/devproxy/badge/v4.0.0)
+![Dev Proxy v4.1.0](https://aka.ms/devproxy/badge/v4.1.0)
 
 ## Contributors
 
@@ -18,6 +18,7 @@ This sample contains a demo web application connected to Microsoft Graph. Using 
 
 Version|Date|Comments
 -------|----|--------
+1.10|December 9, 2026|Updated to Dev Proxy v4.1.0
 1.9|October 29, 2026|Updated to Dev Proxy v4.0.0
 1.8|September 28, 2026|Updated to Dev Proxy v3.3.1
 1.7|July 1, 2026|Updated to Dev Proxy v3.1.0

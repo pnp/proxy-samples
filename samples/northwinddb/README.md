@@ -8,7 +8,7 @@ This sample contains a set of CRUD APIs based on the [Northwind database data](h
 
 ## Compatibility
 
-![Dev Proxy v4.0.0](https://aka.ms/devproxy/badge/v4.0.0)
+![Dev Proxy v4.1.0](https://aka.ms/devproxy/badge/v4.1.0)
 
 ## Contributors
 
@@ -18,6 +18,7 @@ This sample contains a set of CRUD APIs based on the [Northwind database data](h
 
 Version|Date|Comments
 -------|----|--------
+1.13|December 9, 2026|Updated to Dev Proxy v4.1.0
 1.12|October 29, 2026|Updated to Dev Proxy v4.0.0
 1.11|September 28, 2026|Updated to Dev Proxy v3.3.1
 1.10|July 1, 2026|Updated to Dev Proxy v3.1.0

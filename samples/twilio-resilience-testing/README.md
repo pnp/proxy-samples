@@ -10,7 +10,7 @@ Test how your app handles Twilio API errors, rate limiting, and slow responses u
 
 ## Compatibility
 
-![Dev Proxy v4.0.0](https://aka.ms/devproxy/badge/v4.0.0)
+![Dev Proxy v4.1.0](https://aka.ms/devproxy/badge/v4.1.0)
 
 ## Contributors
 
@@ -20,6 +20,7 @@ Test how your app handles Twilio API errors, rate limiting, and slow responses u
 
 | Version | Date | Comments |
 | ------- | ---------------- | --------------- |
+| 1.7 | December 9, 2026 | Updated to Dev Proxy v4.1.0 |
 | 1.6 | October 29, 2026 | Updated to Dev Proxy v4.0.0 |
 | 1.5 | September 28, 2026 | Updated to Dev Proxy v3.3.1 |
 | 1.4 | July 1, 2026 | Updated to Dev Proxy v3.1.0 |

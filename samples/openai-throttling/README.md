@@ -12,7 +12,7 @@ Using this preset you can simulate throttling of the OpenAI API and see how your
 
 ## Compatibility
 
-![Dev Proxy v4.0.0](https://aka.ms/devproxy/badge/v4.0.0)
+![Dev Proxy v4.1.0](https://aka.ms/devproxy/badge/v4.1.0)
 
 ## Contributors
 
@@ -22,6 +22,7 @@ Using this preset you can simulate throttling of the OpenAI API and see how your
 
 Version|Date|Comments
 -------|----|--------
+1.29|December 9, 2026|Updated to Dev Proxy v4.1.0
 1.28|October 29, 2026|Updated to Dev Proxy v4.0.0
 1.27|October 3, 2026|Added `devproxy config get` steps
 1.26|September 28, 2026|Updated to Dev Proxy v3.3.1

@@ -8,7 +8,7 @@ This sample shows how to use Dev Proxy to simulate documentation that coding age
 
 ## Compatibility
 
-![Dev Proxy v4.0.0](https://aka.ms/devproxy/badge/v4.0.0)
+![Dev Proxy v4.1.0](https://aka.ms/devproxy/badge/v4.1.0)
 
 ## Contributors
 
@@ -18,6 +18,7 @@ This sample shows how to use Dev Proxy to simulate documentation that coding age
 
 Version|Date|Comments
 -------|----|--------
+1.1|December 9, 2026|Updated to Dev Proxy v4.1.0
 1.0|December 4, 2026|Initial release
 
 ## Minimal path to awesome

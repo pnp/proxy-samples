@@ -10,7 +10,7 @@
       "This sample contains a preset to record which APIs your app calls, for example in a CI pipeline."
     ],
     "creationDateTime": "2026-11-05",
-    "updateDateTime": "2026-11-05",
+    "updateDateTime": "2026-12-09",
     "products": [
       "Dev Proxy"
     ],
@@ -33,7 +33,7 @@
       },
       {
         "key": "PROXY VERSION",
-        "value": "v4.0.0"
+        "value": "v4.1.0"
       }
     ],
     "thumbnails": [

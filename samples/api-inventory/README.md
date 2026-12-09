@@ -12,7 +12,7 @@ Using this preset, you start Dev Proxy in the background, start and stop recordi
 
 ## Compatibility
 
-![Dev Proxy v4.0.0](https://aka.ms/devproxy/badge/v4.0.0)
+![Dev Proxy v4.1.0](https://aka.ms/devproxy/badge/v4.1.0)
 
 ## Contributors
 
@@ -22,6 +22,7 @@ Using this preset, you start Dev Proxy in the background, start and stop recordi
 
 Version|Date|Comments
 -------|----|--------
+1.1|December 9, 2026|Updated to Dev Proxy v4.1.0
 1.0|November 5, 2026|Initial release
 
 ## Minimal path to awesome
