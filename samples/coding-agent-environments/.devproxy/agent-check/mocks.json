@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dotnet/dev-proxy/main/schemas/v4.2.0/mockresponseplugin.mocksfile.schema.json",
+  "mocks": [
+    {
+      "request": {
+        "url": "https://api.contoso.com/dev-proxy-check"
+      },
+      "response": {
+        "statusCode": 200,
+        "body": {
+          "devProxy": "mocked"
+        }
+      }
+    }
+  ]
+}

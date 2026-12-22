@@ -1,0 +1,72 @@
+[
+  {
+    "name": "pnp-devproxy-coding-agent-environments",
+    "source": "pnp",
+    "title": "Setting up coding-agent environments to test APIs",
+    "shortDescription": "Setup recipes that install Dev Proxy in GitHub Copilot cloud agent, OpenAI Codex, Claude Code and dev container environments, with a check that confirms requests reach Dev Proxy's mocks",
+    "url": "https://github.com/pnp/proxy-samples/tree/main/samples/coding-agent-environments",
+    "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/proxy-samples/tree/main/samples/coding-agent-environments",
+    "longDescription": [
+      "Setup recipes that install Dev Proxy in GitHub Copilot cloud agent, OpenAI Codex, Claude Code and dev container environments, with a check that confirms requests reach Dev Proxy's mocks"
+    ],
+    "creationDateTime": "2026-12-22",
+    "updateDateTime": "2026-12-22",
+    "products": [
+      "Dev Proxy"
+    ],
+    "metadata": [
+      {
+        "key": "SAMPLE ID",
+        "value": "coding-agent-environments"
+      },
+      {
+        "key": "PRESET",
+        "value": "No"
+      },
+      {
+        "key": "MOCKS",
+        "value": "Yes"
+      },
+      {
+        "key": "PLUGIN",
+        "value": "No"
+      },
+      {
+        "key": "PROXY VERSION",
+        "value": "v4.2.0-beta.2"
+      }
+    ],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://github.com/pnp/proxy-samples/raw/main/samples/coding-agent-environments/assets/screenshot.png",
+        "alt": "Verifying the Dev Proxy setup in a coding-agent environment"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "waldekmastykarz",
+        "pictureUrl": "https://github.com/waldekmastykarz.png",
+        "name": "Waldek Mastykarz"
+      }
+    ],
+    "references": [
+      {
+        "name": "Get started with the Dev Proxy",
+        "description": "The tutorial will introduce you to the Dev Proxy and show you how to use its features.",
+        "url": "https://learn.microsoft.com/microsoft-cloud/dev/dev-proxy/get-started"
+      },
+      {
+        "name": "MockResponsePlugin documentation",
+        "description": "The documentation of the MockResponsePlugin for the Dev Proxy.",
+        "url": "https://learn.microsoft.com/microsoft-cloud/dev/dev-proxy/technical-reference/mockresponseplugin"
+      },
+      {
+        "name": "Customize the GitHub Copilot cloud agent environment",
+        "description": "How to preinstall tools in the GitHub Copilot cloud agent environment with copilot-setup-steps.yml.",
+        "url": "https://docs.github.com/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/customize-the-agent-environment"
+      }
+    ]
+  }
+]
