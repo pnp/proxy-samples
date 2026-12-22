@@ -97,14 +97,22 @@ By default, the Feature trusts a Dev Proxy root certificate system-wide after th
 
 ### Install from a release instead of npm
 
-If Node.js isn't available, download a release. Run the setup script from the home folder, because it creates a `devproxy` folder in the current folder:
+If Node.js isn't available, download a release. Run the setup script from the home folder, because it creates a `devproxy-beta` folder in the current folder. The beta command is `devproxy-beta`, so link it as `devproxy`, which `verify.sh` calls:
+
+```bash
+cd ~ && bash -c "$(curl -sL https://aka.ms/devproxy/setup-beta.sh)"
+ln -s "$HOME/devproxy-beta/devproxy-beta" "$HOME/devproxy-beta/devproxy"
+export PATH="$PATH:$HOME/devproxy-beta"
+```
+
+After Dev Proxy v4.2.0 is released, use the stable installer instead:
 
 ```bash
 cd ~ && bash -c "$(curl -sL https://aka.ms/devproxy/setup.sh)"
 export PATH="$PATH:$HOME/devproxy"
 ```
 
-The setup script adds `~/devproxy` to `PATH` in your shell profile. Installation needs `aka.ms`, `raw.githubusercontent.com`, `api.github.com`, `github.com` and `release-assets.githubusercontent.com`.
+The setup script adds its folder (`~/devproxy-beta` or `~/devproxy`) to `PATH` in your shell profile. Installation needs `aka.ms`, `raw.githubusercontent.com`, `api.github.com`, `github.com` and `release-assets.githubusercontent.com`.
 
 ### Dev Proxy versions before v4.2.0
 
