@@ -1,0 +1,9 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "features": {
+    "ghcr.io/dotnet/dev-proxy/dev-proxy:1": {
+      "version": "beta",
+      "trustCertificate": false
+    }
+  }
+}
